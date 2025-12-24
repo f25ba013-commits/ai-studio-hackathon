@@ -4,7 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>群馬県観光ポータル - あなたの旅を、もっと楽しく</title>
+
+    <!-- フォント -->
     <link href="https://fonts.googleapis.com/css2?family=Kosugi+Maru&display=swap" rel="stylesheet">
+
     <style>
         * {
             margin: 0;
@@ -18,16 +21,16 @@
             color: #333;
         }
 
-        /* ヘッダー */
+        /* ヒーロー */
         .hero {
-            background: linear-gradient(135deg, #667ea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             color: white;
             text-align: center;
             padding: 80px 20px;
         }
 
         .hero h1 {
-            font-size: 0.3rem;
+            font-size: 3rem;
             margin-bottom: 20px;
             text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
         }
@@ -55,14 +58,13 @@
             box-shadow: 0 6px 20px rgba(0,0,0,0.3);
         }
 
-        /* コンテナ */
+        /* 共通コンテナ */
         .container {
             max-width: 1200px;
             margin: 0 auto;
             padding: 60px 20px;
         }
 
-        /* セクションタイトル */
         .section-title {
             text-align: center;
             font-size: 2.5rem;
@@ -70,7 +72,7 @@
             color: #667eea;
         }
 
-        /* 特徴セクション */
+        /* 特徴 */
         .features {
             display: flex;
             gap: 30px;
@@ -110,7 +112,7 @@
             color: #666;
         }
 
-        /* 数字セクション */
+        /* 統計 */
         .stats {
             background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
             color: white;
@@ -128,7 +130,6 @@
         }
 
         .stat-item {
-            flex: 1;
             min-width: 200px;
         }
 
@@ -143,7 +144,7 @@
             opacity: 0.9;
         }
 
-        /* CTA セクション */
+        /* CTA */
         .cta-section {
             background: #f8f9fa;
             text-align: center;
@@ -162,10 +163,6 @@
             color: white;
             text-align: center;
             padding: 30px 20px;
-        }
-
-        footer p {
-            margin-bottom: 10px;
         }
 
         footer a {
@@ -187,50 +184,51 @@
                 font-size: 1rem;
             }
 
-            .features {
-                flex-direction: column;
-            }
-
             .stat-number {
                 font-size: 2.5rem;
             }
         }
     </style>
 </head>
+
 <body>
-    <!-- ヒーローセクション -->
+
+    <!-- ヒーロー -->
     <section class="hero">
         <h1>🏔️ 群馬の魅力を発見しよう！</h1>
         <p>温泉、絶景、グルメ。あなたの旅を、もっと楽しく。</p>
-        <a href="spot.html" class="cta-button">今すぐ観光地を探す</a>
+        <a href="spots.html" class="cta-button">今すぐ観光地を探す</a>
     </section>
 
-    <!-- 特徴セクション -->
+    <!-- 特徴 -->
     <section class="container">
         <h2 class="section-title">群馬観光ポータルの3つの特徴</h2>
+
         <div class="features">
             <div class="feature-card">
                 <div class="feature-icon">🗾</div>
                 <h3>豊富な観光地情報</h3>
-                <p>草津温泉、伊香保温泉、尾瀬など、群馬が誇る名所を21ヶ所以上掲載。詳細な情報と写真で、行きたい場所が必ず見つかります。</p>
+                <p>草津温泉、伊香保温泉、尾瀬など、群馬が誇る名所を21ヶ所以上掲載。</p>
+            </div>
 
             <div class="feature-card">
                 <div class="feature-icon">🎉</div>
-                <h3>イベント上報満載</h3>
-                <p>お祭り、花火大会、季節のイベントなど、年間20件以上のイベント情報を掲載。旅行の計画に役立つタイムリーな情報をお届けします。</p>
+                <h3>イベント情報満載</h3>
+                <p>お祭りや花火大会など、年間20件以上のイベント情報を掲載。</p>
             </div>
 
             <div class="feature-card">
                 <div class="feature-icon">⭐</div>
-                <h3>リアルなユーザーレビユー</h3>
-                <p>実際に訪れた人の生の声を38件以上掲載。評価やコメントを参考に、自分にぴったりの観光地を見つけられます。</p>
+                <h3>リアルなユーザーレビュー</h3>
+                <p>実際に訪れた人の声を38件以上掲載。参考にしやすいレビュー。</p>
             </div>
         </div>
     </section>
 
-    <!-- 統計セクション -->
+    <!-- 統計 -->
     <section class="stats">
         <h2 style="font-size: 2.5rem; margin-bottom: 40px;">群馬観光を数字で見る</h2>
+
         <div class="stats-container">
             <div class="stat-item">
                 <div class="stat-number">21+</div>
@@ -246,30 +244,33 @@
             </div>
             <div class="stat-item">
                 <div class="stat-number">4.5</div>
-                <div class="stat-label">平均評化</div>
+                <div class="stat-label">平均評価</div>
             </div>
         </div>
     </section>
 
-    <!-- CTAセクション -->
+    <!-- CTA -->
     <section class="cta-section">
         <h2>さあ、群馬の旅を始めよう！</h2>
         <p style="font-size: 1.2rem; margin-bottom: 30px; color: #666;">
             あなたにぴったりの観光地が、きっと見つかります。
         </p>
-        <a href="spots.html" class="cta-button">観光地一欄を見る</a>
-        <a href="event.html" class="cta-button" style="background: #4ecdc4; margin-left: 15px;">イベント情報を見る</a>
+
+        <a href="spots.html" class="cta-button">観光地一覧を見る</a>
+        <a href="events.html" class="cta-button" style="background:#4ecdc4; margin-left:15px;">
+            イベント情報を見る
+        </a>
     </section>
 
     <!-- フッター -->
     <footer>
-        <p>&copy; 2025 群馬件観光ポータル</p>
+        <p>&copy; 2025 群馬県観光ポータル</p>
         <p>
-            <a href="index.html">トップページ</a> |
+            <a href="index.html">トップ</a> |
             <a href="spots.html">観光地</a> |
-            <a href="events.html">イベント</a> |
-            <a href="stats.html">統計情報</a>
+            <a href="events.html">イベント</a>
         </p>
     </footer>
+
 </body>
 </html>
